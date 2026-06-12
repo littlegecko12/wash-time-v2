@@ -1,0 +1,99 @@
+@import "tailwindcss";
+
+/* Custom CSS for Wash Time */
+@theme {
+  --color-electric-green: #00C853;
+  --color-deep-charcoal: #212121;
+  --color-slate-gray: #424242;
+  --color-light-gray: #f5f5f5;
+  --color-foam-white: #fafafa;
+}
+
+/* Smooth scroll */
+html {
+  scroll-behavior: smooth;
+}
+
+/* 3D Text effect for hero heading */
+.text-3d {
+  text-shadow:
+    0 1px 0 #ccc,
+    0 2px 0 #c9c9c9,
+    0 3px 0 #bbb,
+    0 4px 0 #b9b9b9,
+    0 5px 0 #aaa,
+    0 6px 1px rgba(0,0,0,0.1),
+    0 0 5px rgba(0,0,0,0.1),
+    0 1px 3px rgba(0,0,0,0.3),
+    0 3px 5px rgba(0,0,0,0.2),
+    0 5px 10px rgba(0,0,0,0.25);
+}
+
+/* Bubbly/foamy gradient backgrounds */
+.foam-bg {
+  background: radial-gradient(ellipse at 20% 50%, rgba(0, 200, 83, 0.05) 0%, transparent 50%),
+              radial-gradient(ellipse at 80% 20%, rgba(0, 200, 83, 0.03) 0%, transparent 50%),
+              radial-gradient(ellipse at 40% 80%, rgba(255, 255, 255, 0.8) 0%, transparent 50%),
+              linear-gradient(135deg, #ffffff 0%, #f0faf4 50%, #ffffff 100%);
+}
+
+.foam-bg-dark {
+  background: radial-gradient(ellipse at 20% 50%, rgba(0, 200, 83, 0.08) 0%, transparent 50%),
+              radial-gradient(ellipse at 80% 20%, rgba(0, 200, 83, 0.05) 0%, transparent 50%),
+              linear-gradient(135deg, #1a1a1a 0%, #212121 50%, #1a1a1a 100%);
+}
+
+/* Bubble decoration */
+.bubble {
+  position: absolute;
+  border-radius: 50%;
+  background: radial-gradient(circle at 30% 30%, rgba(255,255,255,0.4), rgba(255,255,255,0.05));
+  pointer-events: none;
+  animation: float 6s ease-in-out infinite;
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0px) scale(1); }
+  50% { transform: translateY(-20px) scale(1.05); }
+}
+
+/* Glossy car shine effect */
+.shine-overlay {
+  background: linear-gradient(135deg, rgba(255,255,255,0.2) 0%, transparent 50%, rgba(255,255,255,0.1) 100%);
+}
+
+/* Testimonial carousel */
+.testimonial-carousel {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+.testimonial-carousel::-webkit-scrollbar {
+  display: none;
+}
+
+/* Nav link hover */
+.nav-link {
+  position: relative;
+}
+.nav-link::after {
+  content: '';
+  position: absolute;
+  bottom: -2px;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background: #00C853;
+  transition: width 0.3s ease;
+}
+.nav-link:hover::after {
+  width: 100%;
+}
+
+/* CTA pulse effect */
+.cta-pulse {
+  animation: ctaPulse 2s ease-in-out infinite;
+}
+@keyframes ctaPulse {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(0, 200, 83, 0.4); }
+  50% { box-shadow: 0 0 0 12px rgba(0, 200, 83, 0); }
+}
